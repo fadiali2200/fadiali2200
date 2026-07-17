@@ -1,139 +1,159 @@
 <div align="center">
 
-<img src="https://capsule-render.com/api?type=waving&color=8b5cf6&height=220&section=header&text=Fadi%20Ali&fontSize=60&fontColor=ffffff&animation=twinkling&fontAlignY=35&desc=Full%20Stack%20Developer%20%7C%20Software%20Engineering%20Student&descAlignY=55&descSize=20" width="100%"/>
+<img src="https://capsule-render.com/api?type=waving&color=0:4c1d95,50:7c3aed,100:c084fc&height=250&section=header&text=Fadi%20Ali&fontSize=65&fontColor=ffffff&animation=twinkling&fontAlignY=35&desc=Full%20Stack%20Developer%20%E2%80%A2%20Software%20Engineering%20Student&descAlignY=55&descSize=20" width="100%"/>
 
 <a href="https://github.com/fadiali2200">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3000&pause=1000&color=8B5CF6&center=true&vCenter=true&width=600&lines=Full+Stack+Developer;Software+Engineering+Student;Building+with+Node.js+%2B+Express+%2B+MongoDB;Exploring+AI+Tools+%26+Automation" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=24&duration=2800&pause=1000&color=A78BFA&center=true&vCenter=true&width=700&lines=Backend-Focused+Full+Stack+Developer;Node.js+%E2%80%A2+Express.js+%E2%80%A2+MongoDB;Building+Real-World+Systems+from+Scratch;AI-Assisted+Development+Enthusiast" alt="Typing SVG" />
 </a>
 
 <br/>
 
-![Open to Work](https://img.shields.io/badge/OPEN%20TO%20WORK-8b5cf6?style=for-the-badge&logo=handshake&logoColor=white)
+<img src="https://img.shields.io/badge/OPEN%20TO%20WORK-4c1d95?style=for-the-badge&logo=handshake&logoColor=white"/>
+<img src="https://img.shields.io/badge/Software%20Engineering%20Student-4c1d95?style=for-the-badge&logo=googlescholar&logoColor=white"/>
 
-<br/>
+<br/><br/>
 
-![Profile Views](https://komarev.com/ghpvc/?username=fadiali2200&color=8b5cf6&style=for-the-badge&label=PROFILE+VIEWS)
-![Followers](https://img.shields.io/github/followers/fadiali2200?color=8b5cf6&style=for-the-badge&label=FOLLOWERS&logo=github)
+<img src="https://komarev.com/ghpvc/?username=fadiali2200&color=7c3aed&style=for-the-badge&label=PROFILE+VIEWS"/>
+<img src="https://img.shields.io/github/followers/fadiali2200?color=7c3aed&style=for-the-badge&label=FOLLOWERS&logo=github"/>
+<img src="https://img.shields.io/github/stars/fadiali2200?color=7c3aed&style=for-the-badge&label=STARS&logo=github"/>
 
 </div>
 
 <br/>
 
-## 👨‍💻 Who I Am
+## 📋 Table of Contents
+<samp>
 
-```typescript
-const fadiAli = {
-  title: "Full Stack Developer / Software Engineering Student",
-  stack: {
-    languages: ["JavaScript"],
-    frontend: ["HTML", "CSS"],
-    backend: ["Node.js", "Express.js", "MongoDB"],
-    aiTools: ["OpenAI API", "Claude", "ChatGPT", "Gemini", "DeepSeek", "Stitch", "Antigravity"],
-  },
-  launchedProjects: ["Gym-Management-System"],
-  certifications: [],
-  status: "Building full-stack apps & exploring AI-assisted development",
-  openTo: ["Full-time roles", "Freelance projects", "Collaborations"],
-};
+[About Me](#-about-me) • [Featured Project](#-featured-project) • [Tech Stack](#️-tech-stack) • [GitHub Analytics](#-github-analytics) • [Connect](#-lets-connect)
+
+</samp>
+
+<img src="https://capsule-render.com/api?type=rect&color=0:4c1d95,100:c084fc&height=3&width=1000" width="100%"/>
+
+## 🧭 About Me
+
+<table width="100%">
+<tr>
+<td width="55%" valign="top">
+
+- 🎓 **Role:** Full Stack Developer & Software Engineering Student
+- 🧩 **Core Stack:** JavaScript, HTML, CSS, Node.js, Express.js, MongoDB
+- 🤖 **Working With:** OpenAI API, Claude, ChatGPT, Gemini, DeepSeek, Stitch, Antigravity
+- 🚀 **Shipped:** Gym Management System (backend)
+- 📌 **Currently:** Sharpening backend architecture & full-stack fundamentals
+- 🎯 **Open To:** Full-time roles, freelance projects & collaborations
+- 💬 **Ask Me About:** Node.js/Express APIs, MongoDB, or AI-assisted dev workflows
+
+</td>
+<td width="45%" valign="top" align="center">
+
+```yaml
+developer:
+  name: Fahad Ali
+  role: Full Stack Developer
+  status: Software Engineering Student
+  focus: Backend Systems & APIs
+  learning: AI-Assisted Development
+  availability: Open to Work
 ```
 
-<br/>
+</td>
+</tr>
+</table>
 
-## 🚀 Featured Projects
+<img src="https://capsule-render.com/api?type=rect&color=0:4c1d95,100:c084fc&height=3&width=1000" width="100%"/>
 
-### Gym Management System
-
-Full-stack Gym Management System backend built with Node.js, Express.js, and MongoDB, featuring authentication, member management, attendance, payments, trainers, and health tracking.
+## 🚀 Featured Project
 
 <div align="center">
 
+### 🏋️ Gym Management System
+
+A full-stack Gym Management System **backend** built with **Node.js, Express.js & MongoDB** — featuring authentication, member management, attendance tracking, payments, trainers, and health tracking.
+
+<img src="https://img.shields.io/badge/Node.js-4c1d95?style=flat-square&logo=node.js&logoColor=white"/>
+<img src="https://img.shields.io/badge/Express.js-4c1d95?style=flat-square&logo=express&logoColor=white"/>
+<img src="https://img.shields.io/badge/MongoDB-4c1d95?style=flat-square&logo=mongodb&logoColor=white"/>
+<img src="https://img.shields.io/badge/JWT_Auth-4c1d95?style=flat-square&logo=jsonwebtokens&logoColor=white"/>
+
+<br/><br/>
+
 <a href="https://github.com/fadiali2200/Gym-Management-System">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=fadiali2200&repo=Gym-Management-System&theme=nord&border_color=8b5cf6&title_color=8b5cf6&text_color=c4b5fd&icon_color=8b5cf6&bg_color=0d1117" />
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=fadiali2200&repo=Gym-Management-System&theme=nord&border_color=7c3aed&title_color=a78bfa&text_color=c4b5fd&icon_color=7c3aed&bg_color=0d1117" />
 </a>
+
+<br/>
+
+| Layer | Technology |
+|---|---|
+| Runtime | Node.js |
+| Framework | Express.js |
+| Database | MongoDB |
+| Auth | JWT / Sessions |
+| Features | Members, Attendance, Payments, Trainers, Health Tracking |
+
+<a href="https://github.com/fadiali2200/Gym-Management-System"><img src="https://img.shields.io/badge/💻_View_Code-000000?style=for-the-badge&logo=github&logoColor=white"/></a>
+<img src="https://img.shields.io/badge/🚧_Not_Deployed_Yet-2d2d2d?style=for-the-badge"/>
 
 </div>
 
-| Layer          | Technology         |
-|----------------|--------------------|
-| Runtime        | Node.js            |
-| Framework      | Express.js         |
-| Database       | MongoDB            |
-| Auth           | JWT / Sessions     |
-| Core Features  | Member Management, Attendance, Payments, Trainers, Health Tracking |
-
-🔗 **Live:** Not deployed yet &nbsp;&nbsp;|&nbsp;&nbsp; 💻 **Code:** [Gym-Management-System](https://github.com/fadiali2200/Gym-Management-System)
-
-<br/>
+<img src="https://capsule-render.com/api?type=rect&color=0:4c1d95,100:c084fc&height=3&width=1000" width="100%"/>
 
 ## 🛠️ Tech Stack
 
-**Languages**
-
-![Skills](https://skillicons.dev/icons?i=js&theme=dark)
-
-**Frontend**
-
-![Skills](https://skillicons.dev/icons?i=html,css&theme=dark)
-
-**Backend / Infra**
-
-![Skills](https://skillicons.dev/icons?i=nodejs,express,mongodb&theme=dark)
-
-**AI Tools**
-
-![Skills](https://skillicons.dev/icons?i=openai,gemini&theme=dark) &nbsp;
-![Claude](https://img.shields.io/badge/Claude-8b5cf6?style=for-the-badge&logo=anthropic&logoColor=white)
-![ChatGPT](https://img.shields.io/badge/ChatGPT-8b5cf6?style=for-the-badge&logo=openai&logoColor=white)
-![DeepSeek](https://img.shields.io/badge/DeepSeek-8b5cf6?style=for-the-badge&logoColor=white)
-![Stitch](https://img.shields.io/badge/Stitch-8b5cf6?style=for-the-badge&logoColor=white)
-![Antigravity](https://img.shields.io/badge/Antigravity-8b5cf6?style=for-the-badge&logoColor=white)
-
-<br/>
-
-## 📊 GitHub Stats
+<table width="100%">
+<tr>
+<td align="center" width="20%"><b>Languages</b><br/><br/><img src="https://skillicons.dev/icons?i=js&theme=dark"/></td>
+<td align="center" width="20%"><b>Frontend</b><br/><br/><img src="https://skillicons.dev/icons?i=html,css&theme=dark"/></td>
+<td align="center" width="20%"><b>Backend</b><br/><br/><img src="https://skillicons.dev/icons?i=nodejs,express,mongodb&theme=dark"/></td>
+<td align="center" width="40%"><b>AI Tools</b><br/><br/><img src="https://skillicons.dev/icons?i=openai,gemini&theme=dark"/></td>
+</tr>
+</table>
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=fadiali2200&show_icons=true&theme=nord&border_color=8b5cf6&title_color=8b5cf6&text_color=c4b5fd&icon_color=8b5cf6&bg_color=0d1117" width="49%"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=fadiali2200&layout=compact&theme=nord&border_color=8b5cf6&title_color=8b5cf6&text_color=c4b5fd&bg_color=0d1117" width="49%"/>
-
-<img src="https://streak-stats.demolab.com?user=fadiali2200&theme=nord&border=8b5cf6&ring=8b5cf6&fire=8b5cf6&currStreakLabel=c4b5fd" width="70%"/>
+<img src="https://img.shields.io/badge/Claude-4c1d95?style=for-the-badge&logo=anthropic&logoColor=white"/>
+<img src="https://img.shields.io/badge/ChatGPT-4c1d95?style=for-the-badge&logo=openai&logoColor=white"/>
+<img src="https://img.shields.io/badge/DeepSeek-4c1d95?style=for-the-badge&logoColor=white"/>
+<img src="https://img.shields.io/badge/Stitch-4c1d95?style=for-the-badge&logoColor=white"/>
+<img src="https://img.shields.io/badge/Antigravity-4c1d95?style=for-the-badge&logoColor=white"/>
 
 </div>
 
-<br/>
+<img src="https://capsule-render.com/api?type=rect&color=0:4c1d95,100:c084fc&height=3&width=1000" width="100%"/>
 
-## 🏆 GitHub Trophies
+## 📊 GitHub Analytics
 
 <div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=fadiali2200&show_icons=true&theme=nord&border_color=7c3aed&title_color=a78bfa&text_color=c4b5fd&icon_color=7c3aed&bg_color=0d1117" width="48%"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=fadiali2200&layout=compact&theme=nord&border_color=7c3aed&title_color=a78bfa&text_color=c4b5fd&bg_color=0d1117" width="48%"/>
+
+<img src="https://streak-stats.demolab.com?user=fadiali2200&theme=nord&border=7c3aed&ring=7c3aed&fire=c084fc&currStreakLabel=c4b5fd&background=0d1117" width="65%"/>
 
 <img src="https://github-profile-trophy.vercel.app/?username=fadiali2200&theme=nord&no-frame=true&no-bg=true&column=7&margin-w=10&margin-h=10" width="100%"/>
 
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=fadiali2200&theme=react-dark&color=7c3aed&line=7c3aed&point=c084fc&area=true&hide_border=true&bg_color=0d1117" width="100%"/>
+
 </div>
 
-<br/>
+<img src="https://capsule-render.com/api?type=rect&color=0:4c1d95,100:c084fc&height=3&width=1000" width="100%"/>
 
-## 📈 Contribution Activity
+## 🤝 Let's Connect
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=fadiali2200&theme=react-dark&color=8b5cf6&line=8b5cf6&point=c4b5fd&area=true&hide_border=true" width="100%"/>
+<a href="https://www.linkedin.com/in/fahad-ali-shahid-92540140b?utm_source=share_via&utm_content=profile&utm_medium=member_android">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+<a href="mailto:fahadch2200@gmail.com">
+  <img src="https://img.shields.io/badge/Email-4c1d95?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<br/><br/>
+
+<sub>⭐ Thanks for visiting my profile — let's build something great together!</sub>
 
 </div>
 
-<br/>
-
-## 🤝 Connect With Me
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-8b5cf6?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/fahad-ali-shahid-92540140b?utm_source=share_via&utm_content=profile&utm_medium=member_android)
-[![Email](https://img.shields.io/badge/Email-8b5cf6?style=for-the-badge&logo=gmail&logoColor=white)](mailto:fahadch2200@gmail.com)
-
-</div>
-
-<br/>
-
-<img src="https://capsule-render.com/api?type=waving&color=8b5cf6&height=150&section=footer" width="100%"/>
-
-</div>
+<img src="https://capsule-render.com/api?type=waving&color=0:4c1d95,50:7c3aed,100:c084fc&height=150&section=footer" width="100%"/>
